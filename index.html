@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VAJ.OS — Personal portfolio of Bharath Vaj, an AI & Data Science undergraduate building web applications and exploring software design.">
+  <title>Bharath Vaj — VAJ.OS Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="VAJ.OS Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">VAJ<span class="brand-accent">.OS</span></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero / Home Section -->
+    <section id="home" class="section hero-section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="status-pulse" aria-hidden="true"></span>
+            <span>VAJ.OS // PORTFOLIO</span>
+          </div>
+          <h1 id="hero-title" class="hero-title">
+            Hi, I’m <span class="text-gradient">Bharath Vaj</span>.
+          </h1>
+          <p class="hero-subtitle">
+            I build web applications and explore software design.
+          </p>
+          <p class="hero-description">
+            I’m a B.Tech Artificial Intelligence &amp; Data Science undergraduate with a growing focus on building practical web apps, structuring clean software, and turning ideas into working systems.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="https://github.com/Bharathvaj10" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <span>GitHub Profile</span>
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M7 13L13 7M13 7H8M13 7V12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media reveal">
+          <div class="photo-frame">
+            <img
+              src="./assets/profile.jpg"
+              alt="Portrait of Bharath Vaj"
+              class="profile-photo"
+              width="420"
+              height="520"
+            >
+            <div class="photo-badge" aria-hidden="true">
+              <span class="mono">SYS.USER</span>
+              <span>Bharath Vaj</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 // ABOUT</span>
+          <h2 id="about-title" class="section-title">Background &amp; Capabilities</h2>
+          <p class="section-lead">
+            Pursuing a B.Tech in Artificial Intelligence &amp; Data Science at Kumaraguru College of Technology (KCT), Coimbatore (2023–2027), with hands-on experience across web development, data analytics, and computer vision.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="panel reveal">
+            <h3 class="panel-title">Technical Skills</h3>
+            <div class="skill-groups">
+              <div class="skill-group">
+                <h4 class="skill-group-label">Web &amp; Languages</h4>
+                <ul class="tag-list">
+                  <li class="tag">Python</li>
+                  <li class="tag">HTML</li>
+                  <li class="tag">CSS</li>
+                  <li class="tag">Django</li>
+                  <li class="tag">Flask</li>
+                  <li class="tag">React.js</li>
+                  <li class="tag">Node.js</li>
+                </ul>
+              </div>
+              <div class="skill-group">
+                <h4 class="skill-group-label">Databases &amp; Tools</h4>
+                <ul class="tag-list">
+                  <li class="tag">MongoDB</li>
+                  <li class="tag">MySQL</li>
+                  <li class="tag">Power BI</li>
+                  <li class="tag">Figma</li>
+                  <li class="tag">VS Code</li>
+                </ul>
+              </div>
+              <div class="skill-group">
+                <h4 class="skill-group-label">AI &amp; Embedded Systems</h4>
+                <ul class="tag-list">
+                  <li class="tag">YOLO</li>
+                  <li class="tag">OpenCV</li>
+                  <li class="tag">Roboflow</li>
+                  <li class="tag">Raspberry Pi</li>
+                  <li class="tag">ESP32</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel reveal">
+            <h3 class="panel-title">Experience &amp; Certifications</h3>
+            <ul class="timeline-list">
+              <li class="timeline-item">
+                <span class="timeline-role">Innovation Engineer Intern</span>
+                <span class="timeline-org">FORGE Innovation &amp; Ventures</span>
+                <p class="timeline-desc">Collaborated in multidisciplinary teams on ideation, prototyping, validation, and technology-driven solution development.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-role">Data Analytics Process Automation</span>
+                <span class="timeline-org">Virtual Internship</span>
+                <p class="timeline-desc">Completed hands-on project work applying data analytics and automation workflows.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-role">Certifications</span>
+                <p class="timeline-desc">AWS Cloud Quest (Cloud Practitioner Fundamentals) &bull; Forge Certification (Innovation &amp; Problem-Solving) &bull; Introduction to Memory Making (NIT Tiruchirappalli)</p>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (Main Section) -->
+    <section id="projects" class="section projects-section" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 // PROJECTS</span>
+          <h2 id="projects-title" class="section-title">Featured Work</h2>
+          <p class="section-lead">
+            Web applications and engineering projects built to solve real problems and explore software architecture.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: FootyHub -->
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <div class="project-meta">
+                <span class="project-index">PRJ_01</span>
+                <span class="project-badge project-badge--live">Live Demo</span>
+              </div>
+              <h3 class="project-title">FootyHub</h3>
+              <p class="project-desc">
+                A Django app for browsing football matches, scores, upcoming fixtures, and teams. The demo uses sample match data.
+              </p>
+            </div>
+            <div class="project-card-bottom">
+              <ul class="stack-list" aria-label="FootyHub tech stack">
+                <li class="stack-item">Django</li>
+                <li class="stack-item">Python</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://footyhub-demo.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <span>Live Demo</span>
+                  <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M7 13L13 7M13 7H8M13 7V12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+                <a href="https://github.com/Bharathvaj10/Football-Hub" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                  <span>Source Code</span>
+                  <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M7 13L13 7M13 7H8M13 7V12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Epixo Robotics -->
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <div class="project-meta">
+                <span class="project-index">PRJ_02</span>
+                <span class="project-badge project-badge--live">Live Demo</span>
+              </div>
+              <h3 class="project-title">Epixo Robotics</h3>
+              <p class="project-desc">
+                A semester team project for AI-powered PET bottle inspection. I adapted and deployed the Flask dashboard as a sample-data demo with detection counts, a material breakdown, and CSV export.
+              </p>
+            </div>
+            <div class="project-card-bottom">
+              <ul class="stack-list" aria-label="Epixo Robotics tech stack">
+                <li class="stack-item">Flask</li>
+                <li class="stack-item">Python</li>
+                <li class="stack-item">YOLO</li>
+                <li class="stack-item">OpenCV</li>
+                <li class="stack-item">Roboflow</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://epixo-sgy4.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <span>Live Demo</span>
+                  <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M7 13L13 7M13 7H8M13 7V12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+                <a href="https://github.com/Bharathvaj10/epixo" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                  <span>Source Code</span>
+                  <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M7 13L13 7M13 7H8M13 7V12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: HealthOrganizer -->
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <div class="project-meta">
+                <span class="project-index">PRJ_03</span>
+                <span class="project-badge">Sign-In Required</span>
+              </div>
+              <h3 class="project-title">HealthOrganizer</h3>
+              <p class="project-desc">
+                A web app for organizing medical reports and managing emergency contacts. The demo requires sign-in.
+              </p>
+            </div>
+            <div class="project-card-bottom">
+              <ul class="stack-list" aria-label="HealthOrganizer category">
+                <li class="stack-item">Web Application</li>
+              </ul>
+              <p class="project-note">Demo requires sign-in.</p>
+              <div class="project-links">
+                <a href="https://github.com/Bharathvaj10/health-organizer" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                  <span>Source Code</span>
+                  <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M7 13L13 7M13 7H8M13 7V12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Agro Fusion -->
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <div class="project-meta">
+                <span class="project-index">PRJ_04</span>
+                <span class="project-badge">ML &amp; Data Analytics</span>
+              </div>
+              <h3 class="project-title">Agro Fusion</h3>
+              <p class="project-desc">
+                A data-driven crop yield prediction system analyzing rainfall and fertilizer usage across Indian states. Merged multi-source agricultural and weather datasets to build Regression and Random Forest predictive models for sustainable fertilizer planning.
+              </p>
+            </div>
+            <div class="project-card-bottom">
+              <ul class="stack-list" aria-label="Agro Fusion tech stack">
+                <li class="stack-item">Python</li>
+                <li class="stack-item">Regression</li>
+                <li class="stack-item">Random Forest</li>
+                <li class="stack-item">EDA</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-content">
+            <span class="section-tag">03 // CONTACT</span>
+            <h2 id="contact-title" class="section-title">Connect on GitHub</h2>
+            <p class="contact-desc">
+              Explore my repositories, follow ongoing web app builds, or reach out through my GitHub profile.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a href="https://github.com/Bharathvaj10" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <span>github.com/Bharathvaj10</span>
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M7 13L13 7M13 7H8M13 7V12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">
+        <span class="mono">VAJ.OS</span> &mdash; Bharath Vaj
+      </p>
+      <p class="footer-copy">Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
